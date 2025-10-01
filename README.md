@@ -41,8 +41,9 @@ A curated list of R packages for statistical analysis and machine learning in th
 23. **[omopgenerics](https://github.com/OHDSI/omopgenerics)** - Simplified generic tools for working with OMOP CDM data.
 24. **[EvidenceSynthesis](https://github.com/OHDSI/EvidenceSynthesis)** - Combine evidence from multiple studies or data sources.
 25. **[ROMOP](https://github.com/OHDSI/ROMOP)** - A flexible framework for research using OMOP CDM data.
-26. **[Strategus](https://github.com/OHDSI/Strategus)** - Automation tools for executing large-scale observational studies.
+26. **[Strategus](https://github.com/OH/DSIStrategus)** - Automation tools for executing large-scale observational studies.
 27. **[DeepPatientLevelPrediction](https://github.com/OHDSI/DeepPatientLevelPrediction)** - Deep learning approaches for patient-level prediction in the OMOP CDM.
+28. **[CohortGenerator](https://github.com/OHDSI/CohortGenerator)** - Generate cohorts for observational studies using the OMOP CDM
 
 ## Contributing
 
